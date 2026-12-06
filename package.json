@@ -1,0 +1,10 @@
+{
+  "name": "tpm-be-miniproject1-bengkelku",
+  "version": "1.0.0",
+  "description": "BengkelKu - Sistem antrian servis motor sederhana (HTML + Vanilla JS ES Modules)",
+  "type": "module",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "license": "MIT"
+}
